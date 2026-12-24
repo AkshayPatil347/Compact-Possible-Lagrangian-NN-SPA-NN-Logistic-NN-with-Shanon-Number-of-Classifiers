@@ -1,0 +1,1 @@
+# Compact-Possible-Lagrangian-NN-SPA-NN-Logistic-NN-with-Shanon-Number-of-Classifiers
