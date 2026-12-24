@@ -17,3 +17,6 @@ One hot Encoding (0 and 1)(requires sigmoid at the output in the forward for 0 t
 Wetson and Watkins Loss (sum over others and relative margin but 
 with mapping loss as MSE instead of hinge loss) -> Both perform on par , but MSE is faster than WW in terms of number of epochs for few cases of
 the architechtures (like Non-Compact Shanon Number of Classifiers) , also contrararily One hot encoding performs faster than SVM ...
+
+Note -> One more reasons for accuracy to be lesser is that all the 16 possibilities are not clearly mentioned in the train and the val , i.e. 
+only 10 possibilities of the classes are mentioned in the if statements , so during validation we can assign the remaining bins to a nearest class by bit flip ....
