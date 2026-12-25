@@ -20,3 +20,6 @@ the architechtures (like Non-Compact Shanon Number of Classifiers) , also contra
 
 Note -> One more reasons for accuracy to be relatively lesser is that all the 16 possibilities of 2**4 are not fully mentioned in the train and the val , i.e. 
 only 10 possibilities of the classes are mentioned in the if statements , so during validation we can assign the remaining bins to a nearest class by bit flip ....
+
+Note -> This method can be thought of as an analogue to multilabel classification , but here it is done for single label multiclass with Shanon Number of classifiers , owing to this 
+BCELogitLoss can also be used as the loss function for all approaches and the results can be noted...(if any improvement) 
